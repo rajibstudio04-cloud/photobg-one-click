@@ -50,7 +50,8 @@ function Block-ExternalPrograms($Programs) {
             Direction = 'Outbound'
             Action = 'Block'
             Program = $program
-            RemoteAddress = @('0.0.0.0-126.255.255.255','128.0.0.0-255.255.255.255','::/0')
+            InterfaceAlias = $externalInterfaces
+            RemoteAddress = 'Any'
         }
         New-NetFirewallRule @rule | Out-Null
     }
@@ -105,6 +106,13 @@ try {
         Set-NetFirewallProfile -Profile Domain,Private,Public -Enabled True
     }
     if (Get-NetFirewallProfile | Where-Object Enabled -ne 'True') { throw 'VM firewall is disabled.' }
+    $loopback = @(Get-NetRoute -AddressFamily IPv4 -DestinationPrefix '127.0.0.0/8' |
+        Select-Object -ExpandProperty InterfaceIndex -Unique)
+    if ($loopback.Count -ne 1) { throw 'The Windows loopback interface is ambiguous.' }
+    $externalInterfaces = @(Get-NetIPInterface | Where-Object {
+        $_.ConnectionState -eq 'Connected' -and $_.InterfaceIndex -notin $loopback
+    } | Select-Object -ExpandProperty InterfaceAlias -Unique)
+    if (!$externalInterfaces.Count) { throw 'The VM network interfaces could not be identified.' }
     Block-ExternalPrograms @($baseFile,$patchFile,(Join-Path $install 'runtime\node.exe'))
     $results[$phase] = 'PASS'
 
