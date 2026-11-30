@@ -14,11 +14,22 @@ jobs:
   upgrade:
     name: Upgrade ${{ matrix.base }} to 1.0.5
     runs-on: windows-2022
+    environment:
+      name: photobg-v105-draft-read-qa-20261130
+      deployment: false
     timeout-minutes: 28
     strategy:
       fail-fast: false
       matrix:
-        base: ['1.0.1', '1.0.2', '1.0.3', '1.0.4']
+        include:
+          - base: '1.0.1'
+            download_secret: PBG_V105_PATCH_101
+          - base: '1.0.2'
+            download_secret: PBG_V105_PATCH_102
+          - base: '1.0.3'
+            download_secret: PBG_V105_PATCH_103
+          - base: '1.0.4'
+            download_secret: PBG_V105_PATCH_104
     steps:
       - name: Fetch isolated QA files
         shell: pwsh
@@ -32,6 +43,6 @@ jobs:
       - name: Verify and test the original installers
         shell: pwsh
         env:
-          PBG_DRAFT_READ_TOKEN: ${{ github.token }}
+          PBG_DRAFT_DOWNLOAD_URL: ${{ secrets[matrix.download_secret] }}
           PBG_TEST_BASE: ${{ matrix.base }}
         run: ./qa/v105-upgrade/Test-Upgrade.ps1 $env:PBG_TEST_BASE

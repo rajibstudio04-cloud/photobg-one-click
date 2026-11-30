@@ -84,16 +84,15 @@ try {
     if (Test-Path -LiteralPath $install) { throw 'A PhotoBG installation already exists in this guest.' }
     $baseFile = Join-Path $folder 'official-base.exe'
     $patchFile = Join-Path $folder 'approved-small-update.exe'
-    $token = $env:PBG_DRAFT_READ_TOKEN
-    if (!$token) { throw 'Draft asset read permission is unavailable.' }
-    $draftApi = "https://api.github.com/repos/$repo/releases/assets/$($sourceAsset.assetId)"
-    Get-Installer $draftApi $patchFile @{
-        Authorization = "Bearer $token"
-        Accept = 'application/octet-stream'
-        'X-GitHub-Api-Version' = '2022-11-28'
+    $draftUrl = $null
+    if (![uri]::TryCreate($env:PBG_DRAFT_DOWNLOAD_URL, [UriKind]::Absolute, [ref]$draftUrl) -or
+        $draftUrl.Scheme -cne 'https' -or
+        $draftUrl.Host -notin @('release-assets.githubusercontent.com','objects.githubusercontent.com')) {
+        throw 'The scoped draft-asset download link is unavailable.'
     }
-    Remove-Item Env:PBG_DRAFT_READ_TOKEN
-    Remove-Variable token
+    Remove-Item Env:PBG_DRAFT_DOWNLOAD_URL
+    Get-Installer $draftUrl.AbsoluteUri $patchFile @{}
+    Remove-Variable draftUrl
     Assert-Bytes $patchFile $sourceAsset.patch
     Get-Installer "https://github.com/$repo/releases/download/v$BaseVersion/PhotoBG-One-Click-Setup.exe" $baseFile @{}
     Assert-Bytes $baseFile $sourceAsset.full
