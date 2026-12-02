@@ -1,0 +1,48 @@
+name: PhotoBG V1.0.8 isolated upgrade acceptance
+
+on:
+  push:
+    branches: [qa/v1.0.8-windows-acceptance-20261202]
+    paths:
+      - '.github/workflows/photobg-v108-upgrade-acceptance.yml'
+      - 'qa/v108-upgrade/**'
+
+permissions:
+  contents: read
+
+jobs:
+  upgrade:
+    name: Upgrade ${{ matrix.base }} to 1.0.8
+    runs-on: windows-2022
+    environment:
+      name: photobg-v108-draft-read-qa-20261202
+      deployment: false
+    timeout-minutes: 28
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - base: '1.0.4'
+            download_secret: PBG_V108_PATCH_104
+          - base: '1.0.5'
+            download_secret: PBG_V108_PATCH_105
+          - base: '1.0.6'
+            download_secret: PBG_V108_PATCH_106
+          - base: '1.0.7'
+            download_secret: PBG_V108_PATCH_107
+    steps:
+      - name: Fetch isolated QA files
+        shell: pwsh
+        run: |
+          git init .
+          if ($LASTEXITCODE) { throw 'QA checkout initialization failed.' }
+          git fetch --no-tags --depth=1 "https://github.com/$env:GITHUB_REPOSITORY.git" $env:GITHUB_SHA
+          if ($LASTEXITCODE) { throw 'QA commit fetch failed.' }
+          git checkout --detach FETCH_HEAD
+          if ($LASTEXITCODE -or (git rev-parse HEAD) -cne $env:GITHUB_SHA) { throw 'QA commit mismatch.' }
+      - name: Verify and test the original installers
+        shell: pwsh
+        env:
+          PBG_DRAFT_DOWNLOAD_URL: ${{ secrets[matrix.download_secret] }}
+          PBG_TEST_BASE: ${{ matrix.base }}
+        run: ./qa/v108-upgrade/Test-Upgrade.ps1 $env:PBG_TEST_BASE

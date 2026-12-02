@@ -1,0 +1,443 @@
+{
+  "bases": {
+    "1.0.4": {
+      "full": {
+        "bytes": 539926479,
+        "sha256": "e2bb0d2a5279c7697a8a59e6422baa41ee2188f061cb57676febff5ef834791b"
+      },
+      "patch": {
+        "name": "PhotoBG-One-Click-Small-Update-1.0.4-to-1.0.8.exe",
+        "bytes": 47650813,
+        "sha256": "2d18e55d1bad14cb6e901f8b3353df10723aee88fa3d4777488d47f6a0159e9a"
+      }
+    },
+    "1.0.5": {
+      "full": {
+        "bytes": 561751771,
+        "sha256": "aab64305859cdf8dadf332bb5dccd38a3ac019dadcfe359f0c5ed86844a9fa0d"
+      },
+      "patch": {
+        "name": "PhotoBG-One-Click-Small-Update-1.0.5-to-1.0.8.exe",
+        "bytes": 15166637,
+        "sha256": "5265e0348297703b76f0ed4b10e99fa02a4cd250c29e3318bd1a1941cc71a501"
+      }
+    },
+    "1.0.6": {
+      "full": {
+        "bytes": 561765714,
+        "sha256": "77c4b3911be8f14aba98cc412d78a2264e8f6af03c26812f9436ef73704f4234"
+      },
+      "patch": {
+        "name": "PhotoBG-One-Click-Small-Update-1.0.6-to-1.0.8.exe",
+        "bytes": 15163207,
+        "sha256": "927cda65336e89c1c7f7682db1430d752cd30e2dbdf67cf673172aa8f600e83b"
+      }
+    },
+    "1.0.7": {
+      "full": {
+        "bytes": 561822761,
+        "sha256": "3389274d3732f70d310eaf0521a3a3be3b85c49027574e3598309e2eba823026"
+      },
+      "patch": {
+        "name": "PhotoBG-One-Click-Small-Update-1.0.7-to-1.0.8.exe",
+        "bytes": 15163205,
+        "sha256": "95077a39a034935af36dd3df45cad2267d600cb6ca305077c7da17d6199df35f"
+      }
+    }
+  },
+  "routes": 19,
+  "configFiles": [
+    {
+      "path": "config/customer-release.json",
+      "bytes": 113,
+      "sha256": "13c459ff0debcd7885c361c0f73ec5459d188f3077f7c5963cfa7b0cfa1781ac"
+    },
+    {
+      "path": "config/helper-version.json",
+      "bytes": 49,
+      "sha256": "2e984ac43cd3996055b8611acab05f44aca26f4693f4c82511c4a5bbc58e49b6"
+    },
+    {
+      "path": "config/premium-license-public-key.pem",
+      "bytes": 113,
+      "sha256": "ccec43a3d970119eb69a0b10bc6cc7daf22cf6c5b0ea66cd2ca6f7b936d0d8e5"
+    },
+    {
+      "path": "config/update-public-key.pem",
+      "bytes": 113,
+      "sha256": "5d8cfc7b845cb25844c91d54771bfd2ad51889069506887656982cab19fdd5f4"
+    },
+    {
+      "path": "desktop/universal-helper-owner-evaluation-start.cjs",
+      "bytes": 15941,
+      "sha256": "4bf151843b177bd3683760011bbd5bad064da2e026713ef5810070bb9699a302"
+    },
+    {
+      "path": "desktop/universal-helper-owner-evaluation-document.cjs",
+      "bytes": 9347,
+      "sha256": "57cfc9da6d78a9c808870e5ea8f40ae838fef14db0d4cea3aa416377290f944d"
+    },
+    {
+      "path": "desktop/universal-helper-owner-evaluation-card.cjs",
+      "bytes": 4714,
+      "sha256": "569e90ba5c56c482e37a0a1a856afcba05a7d6392280ab05a841bc189a62796a"
+    },
+    {
+      "path": "desktop/universal-helper-owner-evaluation-signature.cjs",
+      "bytes": 3396,
+      "sha256": "6bd1dcc9bcf2d7ee6b9b6f0528c76ec02c0601623f0282e4d8ca88ab0e2e1a55"
+    },
+    {
+      "path": "desktop/universal-helper-module-supervisor.cjs",
+      "bytes": 3525,
+      "sha256": "17412c57836e5d48a27e0d01c387270d171caccf3032b5f8c553b4dcac6cbb27"
+    },
+    {
+      "path": "desktop/universal-helper-module-registry.cjs",
+      "bytes": 3623,
+      "sha256": "a08271d05ce82e64c8f0704d08e27d3b3f695526aa580888a17993dcdfa53d95"
+    },
+    {
+      "path": "desktop/universal-helper-card-ownership.cjs",
+      "bytes": 1176,
+      "sha256": "9c6253eb431c319ad6ebae402e68e9a806946a71e078a4e4252bb23b5de9a76f"
+    },
+    {
+      "path": "document-helper/OWNER_DOCUMENT_V2_BUILD_PROOF.json",
+      "bytes": 1945,
+      "sha256": "9167212e1b50d782d25176567b9dc73ec3c324680b0343c8760dcf0fd6a4aa32"
+    },
+    {
+      "path": "modules/card-v36/OWNER_EVALUATION_V36_MANIFEST.json",
+      "bytes": 500,
+      "sha256": "e1ab636598f2ad2f157f6d7e5ea49a920ac32c56f27a3e05aa1b638b6d201975"
+    },
+    {
+      "path": "signature-helper/SIGNATURE_STAGE_MANIFEST.json",
+      "bytes": 44832,
+      "sha256": "b040e61983b6909a165f749c75ed7baefa91d96adc66b03f723b814e28f5d638"
+    },
+    {
+      "path": "modules/pdf-tools/PhotoBG-Pdf-Tools.exe",
+      "bytes": 4125957,
+      "sha256": "5ede6647ba4f6c52dd30c92d6cc0138ea468f36979e3b580a48170b2ac49b9f8"
+    }
+  ],
+  "moduleFiles": [
+    {
+      "path": "app-server/.next/server/app-paths-manifest.json",
+      "bytes": 18136,
+      "sha256": "b2b85deee98d02393b74f2aaf1ef56f4e4de4bbe096725c4383abef615e3d1d2"
+    },
+    {
+      "path": "app-server/.next/server/app/api/windows-offline/id-card-maker/route.js",
+      "bytes": 12009,
+      "sha256": "74d12ec2e54c78fe8c119cf92886475b450da8f5d4f689438c6f45dc7a655e66"
+    },
+    {
+      "path": "app-server/.next/server/app/api/windows-offline/pdf-tools/[tool]/route.js",
+      "bytes": 13460,
+      "sha256": "58efbb6e613b4fadf548859605bd849d9b6ea326c5d477b0f06a8516fcff371e"
+    },
+    {
+      "path": "app-server/.next/server/app/api/windows-offline/smart-form-fill/bridge/route.js",
+      "bytes": 17258,
+      "sha256": "22f30819bb9243d9b7c810f0fc7b915f9f06dc95bff736fac8e63c857d567f4d"
+    },
+    {
+      "path": "app-server/.next/server/app/api/windows-offline/smart-form-fill/route.js",
+      "bytes": 14814,
+      "sha256": "cf010dab7a9468219cdeb7d830c5390ac7850a310623053a6f40baddc7eb6f1c"
+    },
+    {
+      "path": "app-server/.next/server/app/api/windows-offline/tool-output-authorization/route.js",
+      "bytes": 9999,
+      "sha256": "c9efe6a357c5f89282bc9129f79dab4d53e05c8ab70db70d08521b7b63702e77"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-card-print/page.js",
+      "bytes": 28815,
+      "sha256": "03f721d0e6a4a0604b471aa0d81e305bc94e2a99441fb5bd24354685757a7363"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-compress-pdf/page.js",
+      "bytes": 32338,
+      "sha256": "edecd142c06d917ed1ae58a291b97b6ab2c4f3c763600b2ab918fad24c722a08"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-documents/page.js",
+      "bytes": 31928,
+      "sha256": "df4e9ef471623c0e9b1ae88d5311df3ba6f27b400c65bfb2cfd15873e53e48df"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-exam-form/page.js",
+      "bytes": 54764,
+      "sha256": "1364016f37423695794ea37956bf357ce992deaf6bfb9896fc50db5f7d26db77"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-id-card-maker/page.js",
+      "bytes": 26315,
+      "sha256": "95c892115614136c1bbffae99ccc58ca04d526d5a8ae82222c8274235a8e38d8"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-invoice-maker/page.js",
+      "bytes": 24713,
+      "sha256": "d14f4065055f40b2e5a6df24dc573729aabbbf992cf10cae7cc92257ce573fee"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-jpg-to-pdf/page.js",
+      "bytes": 33953,
+      "sha256": "14cce9f5dc13442a9285acc393792db41d09fd60beaab005d301d200001fa99d"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-master-history/page.js",
+      "bytes": 31426,
+      "sha256": "37905a62625e000baa1e802fc6ae4c71d9b184144f03906384fdfb3c10cbd638"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-multiple-booklet/page.js",
+      "bytes": 24724,
+      "sha256": "1301340d7dd9ca3016c40f4d7e73994d9d92c40630aad6569da08f7ea1725a28"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-one-click-pdf/page.js",
+      "bytes": 53749,
+      "sha256": "79bb6482f72496c59ec51ddd527059a8caae7b20f3deeef2c19ba7238cd5a047"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-original-editor/page.js",
+      "bytes": 174364,
+      "sha256": "970bec16556a380cfdb4fbde55696b0ec77ddcaa72f3479a3e507fec27106fd4"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-pdf-to-jpeg/page.js",
+      "bytes": 32488,
+      "sha256": "129c89e6f95c9d7ade7b7e58fe8b17f4dec69e45126931c1c1d8f34b74c72453"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-pdf-to-word/page.js",
+      "bytes": 30579,
+      "sha256": "998f576d84ce6d6a55b7a51aa09683ba23fc682814190cbaa3520170c32eedbf"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-phone-connect/page.js",
+      "bytes": 33241,
+      "sha256": "f2f46bd1ac09ebfea22ea97cce78dd2c9ffa60ad7b414dd92fbe564e047bc975"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-restaurant-menu/page.js",
+      "bytes": 24722,
+      "sha256": "a842bc655e7349851685f0709a33249af6c7246b160910baf77274efaf79efc7"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-resume-builder/page.js",
+      "bytes": 29107,
+      "sha256": "63b61b8b973e0c6574b049ad22c11ba56c02abe4c27a26762b9b536dae1a92c6"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-signature-verification/page.js",
+      "bytes": 25819,
+      "sha256": "3bee16475ad28099a0165b2e9217e0dd29b4d2d6d5a2b67ae8fd56cff72c2115"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-smart-form-fill/page.js",
+      "bytes": 47641,
+      "sha256": "ad010a05444c3886d77b4a7769ffd002258aa730fc4e34d4158a4a492bb1f934"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-smart-paper-saver/page.js",
+      "bytes": 24727,
+      "sha256": "baf58a7fa42cbf55c69aa4ed404780916919f393b3c8e8afe43054942c443ae7"
+    },
+    {
+      "path": "app-server/.next/server/app/offline-whatsapp-import/page.js",
+      "bytes": 24715,
+      "sha256": "3a3ad57806d0a23751119ba64363df6bf7c9e52b3f1356f14e76ef3f5e40f2dd"
+    },
+    {
+      "path": "app-server/public/ocr-assets/asset-manifest.json",
+      "bytes": 3018,
+      "sha256": "39ca9a84da60a33540f42b84f0f0dfc2027951ecbde3232e4f5bc5e730e03f5e"
+    },
+    {
+      "path": "app-server/public/pdf-engine/5.6.205/pdf.worker.min.mjs",
+      "bytes": 1298206,
+      "sha256": "7fc442c268d107d656755252cf38c422a88e825b7f0caaac6a5f58364dff4179"
+    },
+    {
+      "path": "app-server/runtime/prebuilt/app.css",
+      "bytes": 340174,
+      "sha256": "7b4d177e623541412d96d912e79c6afb8efe5a60cf63da90a12f426cd8b87866"
+    },
+    {
+      "path": "app-server/runtime/prebuilt/app.js",
+      "bytes": 888529,
+      "sha256": "f519a9c44323a4689ab06642ed7c79364cb5bbe5b1cc8000b71ae6104663ddfd"
+    },
+    {
+      "path": "app-server/scripts/epson_multi_template_bridge.py",
+      "bytes": 13061,
+      "sha256": "188927941da22111a3192915e62b9bd8f5141886689bbaae543ad6131a0ebf27"
+    },
+    {
+      "path": "app-server/scripts/local-resume-builder.mjs",
+      "bytes": 7902,
+      "sha256": "18ada7410d52cc9a254d9bf9673efe21a6c9d13fc26c306700b8c99006f56ce7"
+    },
+    {
+      "path": "app-server/scripts/local-resume-ocr.mjs",
+      "bytes": 8006,
+      "sha256": "d4cd55ffa01f78bece83e06a313a2d4cf6ad9ab91b04bbd0c8de0c383785616f"
+    },
+    {
+      "path": "app-server/scripts/local-smartfill-proxy.mjs",
+      "bytes": 2761,
+      "sha256": "5d2085aa9916fcb7d6df8257769dc492d089f8053cf283f70f83eeac510fe403"
+    },
+    {
+      "path": "app-server/scripts/pdf_compress_bridge.py",
+      "bytes": 6818,
+      "sha256": "dce5dd2d8e09e38545b306f0def7c653f510b921ab406a65ff76734e5fe5d07a"
+    },
+    {
+      "path": "app-server/scripts/pdf_to_images_bridge.py",
+      "bytes": 3401,
+      "sha256": "f79672da905004651bcd1586d98c64065c827b60cbcc0fa774505231242f70e8"
+    },
+    {
+      "path": "app-server/scripts/pdf_to_word_bridge.py",
+      "bytes": 16437,
+      "sha256": "6efccdaf474e23d2c2da12eedce31ee4746586cea5af9a7a50ad3c5672db3560"
+    },
+    {
+      "path": "app-server/server.js",
+      "bytes": 7077,
+      "sha256": "f6a872037c77a7948086911a150c0408129f730c611dacb4301028f31da908ce"
+    },
+    {
+      "path": "desktop/universal-helper-owner-evaluation-launch.vbs",
+      "bytes": 718,
+      "sha256": "18da9c4173f8f1abaaa8bcc32d79832b80f739cad97130c2dee682f9091deaec"
+    },
+    {
+      "path": "document-helper/OWNER_DOCUMENT_V2_BUILD_PROOF.json",
+      "bytes": 1945,
+      "sha256": "9167212e1b50d782d25176567b9dc73ec3c324680b0343c8760dcf0fd6a4aa32"
+    },
+    {
+      "path": "document-helper/node_modules/next/dist/bin/next",
+      "bytes": 17023,
+      "sha256": "2f50959c48cabb38c18e30354b0f0e3fd01d18181daa95d0650158b36581661c"
+    },
+    {
+      "path": "idcard-service/PhotoBG-IDCard-Service/PhotoBG-IDCard-Service.exe",
+      "bytes": 7627617,
+      "sha256": "79f9b01c052efc78073a1b1f0ed116c212dcd330dd508b1f0a28b709dcc6f998"
+    },
+    {
+      "path": "idcard-service/PhotoBG-IDCard-Service/SERVICE_SHA256SUMS.txt",
+      "bytes": 12037,
+      "sha256": "9b0993f72c29aee9a4a82e47380b512fa5d5e2b14834168c8954532f8310f6b2"
+    },
+    {
+      "path": "idcard-service/PhotoBG-IDCard-Service/_internal/app/assets/owner-epson-template.etdx",
+      "bytes": 3001,
+      "sha256": "b45a89b53d7d545b27a1c9ad1136f25ffd3e3a1a21428c5904074c4204654eb6"
+    },
+    {
+      "path": "idcard-service/PhotoBG-IDCard-Service/_internal/app/ui/index.html",
+      "bytes": 26232,
+      "sha256": "69e660262bdd9defa3041b51d2a4b3f53e662e679c6cd5fb043d3688383ecf6d"
+    },
+    {
+      "path": "model-seed/core.bin",
+      "bytes": 98484532,
+      "sha256": "eff9216bb2f9d3f023d9c2b7196845a7485739ab1f231593633e4d2344ffc516"
+    },
+    {
+      "path": "modules/card-v36/OWNER_EVALUATION_V36_MANIFEST.json",
+      "bytes": 500,
+      "sha256": "e1ab636598f2ad2f157f6d7e5ea49a920ac32c56f27a3e05aa1b638b6d201975"
+    },
+    {
+      "path": "modules/card-v36/PhotoBG-CardPrint-V36.exe",
+      "bytes": 8903327,
+      "sha256": "da2f04ece0763591dcbbfc222510f68002112ade9b9c5c9d9e47f78488ea2b6c"
+    },
+    {
+      "path": "modules/card-v36/_internal/cv2/cv2.pyd",
+      "bytes": 86293504,
+      "sha256": "f1e76ab01cf4d33af780adf8ada1a26c5eaeecc55d2cbe8a5e288195e8f9b0dd"
+    },
+    {
+      "path": "modules/card-v36/_internal/index.html",
+      "bytes": 59901,
+      "sha256": "56390e0cba7e1242e04b07fc1cb5eb0fb5384c78b1d50543ed0b2148afb1d37a"
+    },
+    {
+      "path": "modules/one-click-window/PhotoBG.OneClick.exe",
+      "bytes": 129536,
+      "sha256": "dc1a7c809776a5d897aca0fce142f5ee4ea2343feda4c2cb82e4bc8cc2666a17"
+    },
+    {
+      "path": "modules/owner-epson-template.etdx",
+      "bytes": 3001,
+      "sha256": "b45a89b53d7d545b27a1c9ad1136f25ffd3e3a1a21428c5904074c4204654eb6"
+    },
+    {
+      "path": "modules/pdf-tools/PhotoBG-Pdf-Tools.exe",
+      "bytes": 4125957,
+      "sha256": "5ede6647ba4f6c52dd30c92d6cc0138ea468f36979e3b580a48170b2ac49b9f8"
+    },
+    {
+      "path": "modules/pdf-tools/_internal/pymupdf/_mupdf.pyd",
+      "bytes": 13037056,
+      "sha256": "0e652f1cfd020407632d09128b36dc83b70ea4f5cf7c8d43614158bbb663bdd5"
+    },
+    {
+      "path": "modules/pdf-tools/_internal/pymupdf/mupdfcpp64.dll",
+      "bytes": 26321408,
+      "sha256": "440f3e352ca2dad45202f224350e5d041d4b514eba9ae428fdee6f6fd0ded20b"
+    },
+    {
+      "path": "modules/smart-form-fill/desktop/PhotoBG.SmartAutoFill.S05Preview.exe",
+      "bytes": 152064,
+      "sha256": "f9d34eae7f12b4311e9361b987bb2962193015f20249855b92459be4d8582d39"
+    },
+    {
+      "path": "modules/smart-form-fill/runtime/dotnet/dotnet.exe",
+      "bytes": 157480,
+      "sha256": "d20cc5cd62faf6a593a19149cb7b6ecd7d3ce7b06c19e6682767eb09e83ff6a2"
+    },
+    {
+      "path": "modules/smart-form-fill/source/src/local/data-profile.mjs",
+      "bytes": 2020,
+      "sha256": "f171070ac90ce4ec9dbc9c9e063af6665548558c6b20915337b99cadacf99200"
+    },
+    {
+      "path": "modules/smart-form-fill/source/windows/s05-synthetic-acceptance/src/s05-windows-bridge.mjs",
+      "bytes": 13680,
+      "sha256": "6959791216340dda1136b71801f62eb497b20608064b27822cbfa90d5741e863"
+    },
+    {
+      "path": "runtime/node.exe",
+      "bytes": 92534088,
+      "sha256": "9a4eb5f1c29c6a2e93852ead46b999e284a6a5ca8bab4d4e241d587d025a52de"
+    },
+    {
+      "path": "signature-helper/SIGNATURE_STAGE_MANIFEST.json",
+      "bytes": 44832,
+      "sha256": "b040e61983b6909a165f749c75ed7baefa91d96adc66b03f723b814e28f5d638"
+    },
+    {
+      "path": "signature-helper/runtime/openssl.exe",
+      "bytes": 830136,
+      "sha256": "724e6f4efc22c99ede54f830f9eacbf095122aeb92aa14682cfa6fafc8a135f9"
+    },
+    {
+      "path": "signature-helper/scripts/pdf-signature-verification/local-server.mjs",
+      "bytes": 16787,
+      "sha256": "5c6f12b61a404349e10132b2773951c0c505e92abf72cb02066507067847b199"
+    }
+  ]
+}
