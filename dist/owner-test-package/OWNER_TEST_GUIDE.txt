@@ -1,0 +1,17 @@
+Smart Customer Ledger (PLAN-RZ-PBG-LEDGER-001 V1.0) - Owner Local Test Package
+1. Double-click Launch-Smart-Customer-Ledger.bat
+2. It opens locally at http://127.0.0.1:48120 in Edge/Chrome App Mode (no internet required).
+3. First open Settings > Business Profile and enter YOUR Business Name (used on WhatsApp, PDF and colour statement).
+4. Test business date selector, customer creation, quick work entry, Cash/PhonePe/UPI payment, WhatsApp preview/launch, PDF statement, and backup/restore.
+5. Database is stored in %LOCALAPPDATA%\PhotoBG\SmartCustomerLedger\smart_customer_ledger.db
+
+WhatsApp test (use a synthetic customer whose phone is YOUR OWN test number):
+5. Open WhatsApp > choose mode > Open WhatsApp. Check the chat name is the test recipient.
+6. Click the message box, press Ctrl+V, look at the preview. Do NOT press Send unless you want to.
+7. Click "I see it in WhatsApp" or "Not appearing" in the ledger. For Send All, then click Copy PDF, Ctrl+V, then Put Text in Chat.
+8. If a preview does not appear, click Open File Folder and drag the file into the chat.
+
+WhatsApp (current flow): choose Colour Photo, Statement PDF or Send All > Open WhatsApp.
+The customer's chat opens with the short caption. Check the chat name, press Ctrl+V once,
+check the preview (caption included) and press Send yourself. Send All: then click Copy Statement PDF, Ctrl+V, Send.
+
